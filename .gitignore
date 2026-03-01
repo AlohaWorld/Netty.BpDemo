@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Java compile outputs
+*.class
+*.log
+*.tmp
+
+# Build/package outputs
+bin/
+
+# Downloaded dependencies
+lib/*.jar
+
+# Optional backup artifacts
+backup/*.tar.gz
