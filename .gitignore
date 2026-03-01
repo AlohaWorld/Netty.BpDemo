@@ -10,7 +10,7 @@
 bin/
 
 # Downloaded dependencies
-lib/*.jar
+# Keep lib/*.jar tracked for this demo repo.
 
 # Optional backup artifacts
 backup/*.tar.gz
